@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101015">
+  <meta name="description" content="开放变量，Kiwoo 校园 AI 互动艺术创作赛。用一句话，做一件别人能玩的作品。一等奖 ¥10,000。">
+  <title>开放变量｜Kiwoo 校园 AI 互动艺术创作赛</title>
+  <link rel="icon" href="./assets/kiwoo-star.png" type="image/png">
+  <link rel="stylesheet" href="./site.css?v=20261203-chapters">
+  <script src="./assets/vendor/p5.min.js" defer></script>
+  <script src="./app.js?v=20261203-chapters" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#join">跳到参与方式</a>
+  <div class="world" id="world" role="group" tabindex="0" aria-label="互动作品现场。首屏用方向键浏览校徽，按回车互动。"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Kiwoo，回到首页">kiwoo<span aria-hidden="true">.</span></a>
+    <nav aria-label="活动导航">
+      <a class="rules-link" href="#rules">规则</a>
+      <a class="entry-link" href="#join">参加创作赛<span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="chapter opening" id="top" aria-labelledby="page-title">
+      <span class="anchor" id="schools" aria-hidden="true"></span>
+      <div class="caption">
+        <p class="overline">Kiwoo 校园 AI 互动艺术创作赛</p>
+        <h1 id="page-title" class="reveal-title">开放变量</h1>
+        <p class="dek"><button class="hero-sentence" id="hero-sentence" type="button" data-phase="text"><span class="sentence-letters">用一句话，做一件别人能玩的作品。</span></button></p>
+        <div class="hero-actions">
+          <a class="primary hero-action" href="#join">发一件作品<span aria-hidden="true">↗</span></a>
+          <p>一等奖 ¥10,000</p>
+        </div>
+      </div>
+      <a class="next" href="#water">向下看作品<span aria-hidden="true"></span></a>
+    </section>
+
+    <section class="chapter water" id="water" aria-labelledby="water-title">
+      <span class="anchor" id="works" aria-hidden="true"></span>
+      <span class="anchor" id="ink" aria-hidden="true"></span>
+      <div class="artwork-label artwork-options" role="group" aria-label="第一幕作品" hidden>
+        <button type="button" data-design="false" aria-pressed="true" title="梵高《星月夜》">星月夜</button>
+        <button type="button" data-design="true" aria-pressed="false">光谱海报</button>
+      </div>
+      <div class="chapter-copy">
+        <div class="chapter-lead">
+          <p class="overline">用 Kiwoo 创作</p>
+          <h2 id="water-title" class="reveal-title">把观点做成作品</h2>
+          <p>从你的观察、情绪或艺术兴趣出发。用自己的话写出创意和互动方式，生成初稿，再通过试玩和反馈打磨。</p>
+        </div>
+        <div class="chapter-detail">
+          <h3>题材和形式不限</h3>
+          <p>互动艺术、小游戏、音画体验和创意网页都可参赛。创作过程中有短教程和线上答疑。</p>
+        </div>
+      </div>
+      <a class="next" href="#imprint">投稿与评选<span aria-hidden="true"></span></a>
+    </section>
+
+    <section class="chapter imprint" id="imprint" aria-labelledby="imprint-title">
+      <span class="anchor" id="cut" aria-hidden="true"></span>
+      <p class="artwork-label"><cite>维米尔《戴珍珠耳环的少女》</cite></p>
+      <div class="chapter-copy">
+        <div class="chapter-lead">
+          <p class="overline">投稿与专业评选</p>
+          <h2 id="imprint-title" class="reveal-title">把作品交给观众</h2>
+          <p>每人最多投稿 3 件独立作品。提交作品链接、操作说明和创作阐述，写明怎样使用 AI、做过哪些修改。</p>
+        </div>
+        <div class="chapter-detail">
+          <h3>3 位评委实际体验，独立评分</h3>
+          <dl class="chapter-scores" aria-label="评分维度和分值">
+            <div><dt>创意表达</dt><dd>40<span>分</span></dd></div>
+            <div><dt>完成度</dt><dd>30<span>分</span></dd></div>
+            <div><dt>作品体验</dt><dd>20<span>分</span></dd></div>
+            <div><dt>AI 过程</dt><dd>10<span>分</span></dd></div>
+          </dl>
+        </div>
+      </div>
+      <a class="next" href="#afterimage">展映与奖励<span aria-hidden="true"></span></a>
+    </section>
+
+    <section class="chapter afterimage" id="afterimage" aria-labelledby="afterimage-title">
+      <span class="anchor" id="glaze" aria-hidden="true"></span>
+      <div class="artwork-label artwork-options" role="group" aria-label="第三幕作品" hidden>
+        <button type="button" data-design="false" aria-pressed="true" title="塞尚《苹果与橘子》">苹果与橘子</button>
+        <button type="button" data-design="true" aria-pressed="false">折光灯</button>
+      </div>
+      <div class="chapter-copy">
+        <div class="chapter-lead">
+          <p class="overline">线上展映与创作交流</p>
+          <h2 id="afterimage-title" class="reveal-title">让作品被看见</h2>
+          <p>有效投稿获电子证书，作品进入线上展区。入选作品将获得评语，作者可参与线上展映和交流。</p>
+        </div>
+        <div class="chapter-detail chapter-award">
+          <h3>一等奖</h3>
+          <strong>¥10,000</strong>
+          <p>另有 150 份 ¥300 创作鼓励金。</p>
+        </div>
+      </div>
+      <a class="next" href="#join">参加创作赛<span aria-hidden="true"></span></a>
+    </section>
+
+    <section class="call" id="join" aria-labelledby="join-title">
+      <div class="call-layout">
+        <div class="call-main">
+          <p class="overline">面向艺术设计学生</p>
+          <h2 id="join-title">让创意成为<br>可体验的艺术作品</h2>
+          <p class="call-intro">题材和形式不限。每人最多投稿 3 件不同作品。</p>
+          <a class="primary call-action" href="https://kiwoo.ai/community#studio-heading" data-kiwoo="join">在 Kiwoo 开始创作<span aria-hidden="true">↗</span></a>
+        </div>
+        <aside class="prize" id="reward" aria-label="参赛奖励">
+          <h3>一等奖 <span>1 名</span></h3>
+          <strong class="prize-amount">¥10,000</strong>
+          <dl class="prize-tiers">
+            <div><dt>二等奖 <span>2 名</span></dt><dd>¥3,000 / 人</dd></div>
+            <div><dt>三等奖 <span>5 名</span></dt><dd>¥1,000 / 人</dd></div>
+            <div><dt>创作鼓励金 <span>150 名</span></dt><dd>¥300 / 人</dd></div>
+          </dl>
+          <p>有效投稿的作者获电子证书，作品进入线上展区。</p>
+        </aside>
+        <div class="steps">
+          <h3>怎么参赛</h3>
+          <ol>
+            <li><strong>注册并创作</strong><span>注册或登录 Kiwoo，用一句话描述想做的作品。</span></li>
+            <li><strong>试玩并发布</strong><span>试一遍作品的互动，调整好后在 Kiwoo 发布。</span></li>
+            <li><strong>提交作品材料</strong><span>准备体验链接和创作说明。投稿日期与入口待公布。</span></li>
+          </ol>
+          <section class="entry-rules" id="rules" aria-labelledby="rules-title" tabindex="-1">
+            <h3 id="rules-title">参赛规则</h3>
+            <div class="rule-basics">
+              <div>
+                <h4>作品资格</h4>
+                <p>每位作者最多提交 3 件独立原创作品。同一项目的更新、截图和录屏合并计为 1 件。作品须发布在 Kiwoo，链接可访问，互动可完成。</p>
+              </div>
+              <div>
+                <h4>投稿材料</h4>
+                <p>作品链接、操作说明、创作阐述，以及 AI 的使用和修改过程。</p>
+              </div>
+            </div>
+            <details>
+              <summary>专业评选与评分标准</summary>
+              <p>经过资格核验和初评，选出 30 位作者，每位 1 件作品进入终评。3 位评委实际体验后独立打分，取平均分。评委名单将在征集前公示。</p>
+              <table class="rule-table score-table">
+                <caption class="sr-only">专业评选的评分标准</caption>
+                <thead><tr><th scope="col">维度与判断依据</th><th scope="col">分值</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">创意与艺术表达<span>原创观点、审美判断和表达</span></th><td>40</td></tr>
+                  <tr><th scope="row">作品完成度<span>视觉一致性、细节和整体呈现</span></th><td>30</td></tr>
+                  <tr><th scope="row">作品体验<span>操作清晰，体验服务于作品表达</span></th><td>20</td></tr>
+                  <tr><th scope="row">AI 创作过程<span>作者的选择、修改和判断</span></th><td>10</td></tr>
+                </tbody>
+              </table>
+              <p>主奖每位作者取最高奖。创作鼓励金按初评成绩另选作者，与主奖不重复。</p>
+            </details>
+            <details>
+              <summary>小红书分享奖励，最高 ¥1,000</summary>
+              <p>未获主奖的有效投稿作者可自愿在小红书分享自己的 Kiwoo 作品。笔记应出现 Kiwoo 名称并演示作品，说明创作想法、一次具体修改和互动方式。申领时提交作品、笔记和数据凭据。</p>
+              <table class="rule-table">
+                <caption class="sr-only">小红书作品体验笔记的分享奖励</caption>
+                <thead><tr><th scope="col">单篇有效点赞达到</th><th scope="col">奖励金额</th></tr></thead>
+                <tbody>
+                  <tr><td>100 赞</td><td>¥200</td></tr>
+                  <tr><td>300 赞</td><td>¥300</td></tr>
+                  <tr><td>500 赞</td><td>¥400</td></tr>
+                  <tr><td>1,000 赞</td><td>¥600</td></tr>
+                  <tr><td>2,000 赞</td><td>¥800</td></tr>
+                  <tr><td>3,000 赞及以上</td><td>¥1,000</td></tr>
+                </tbody>
+              </table>
+              <p>每人按单篇最高档发放，可与创作鼓励金同领。点赞数以统计截止时的核验结果为准，已领取的奖励补发差额。核验后 5 个工作日内发放。</p>
+            </details>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div class="scene-progress" aria-hidden="true"><span id="progress-fill"></span></div>
+  <p class="sr-only" id="crest-status" role="status"></p>
+</body>
+</html>
